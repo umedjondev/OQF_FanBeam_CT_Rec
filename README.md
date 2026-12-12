@@ -76,9 +76,9 @@ Output of `oqf_htc2022_multi.py` (`results_htc2022/table_htc2022.tex`):
 The CT data are the training (teaching) phantoms of the Helsinki Tomography Challenge 2022, published on Zenodo under the
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) licence:
 
-> A. Meaney, F. Silva de Moura, M. Juvonen, S. Siltanen, *Helsinki Tomography Challenge 2022 (HTC2022) open tomographic dataset*, Zenodo, 2023. https://doi.org/10.5281/zenodo.8041800
+> A. Meaney, F. Silva de Moura, S. Siltanen, *Helsinki Tomography Challenge 2022 open tomographic dataset (HTC 2022)*, version 1.0.0, Zenodo, 29 July 2022. https://doi.org/10.5281/zenodo.6937616
 
-Please cite the dataset if you use these files.
+The original files are `htc2022_<name>_full.mat`; the `.npz` files contain the same sinograms and geometry in NumPy format. Please cite the dataset if you use these files.
 
 ## Reference
 
